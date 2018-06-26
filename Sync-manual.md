@@ -60,7 +60,7 @@ Deploy a contract on VeChainThor
 
 |parameter | description | remark |
 | --- | --- | --- |
-| contract Owner | transaction sending will be contract owner as default  | select from account list |
+| contract Deployer | transaction sending will be contract owner as default  | select from account list |
 | contract Data | contract data(hex format) | user need to convert the code into hex format |
 | expiration | the transaction expires | Unit:Number of blocks<br>Suggestion : 720 <br>Block Number ∈[blockRef.number , BlockRef.number + expiration] |
 | Maximum gas | The amount of gas to use for the transaction|-  |

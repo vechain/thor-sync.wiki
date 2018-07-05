@@ -34,7 +34,7 @@ Transfer amount of VET to a recipient
 | from | transaction sender |-  |
 | to  | recipient’s address  |-  |
 | value | amount transferred to the recipient  | Unit : VET |
-| expiration | the transaction expires | Unit:Number of blocks<br>Suggestion : 720 <br>Block Number ∈[blockRef.number , BlockRef.number + expiration] |
+| expiration | the transaction expires | Unit:Number of blocks<br> `720` as default value <br>Block Number ∈[blockRef.number , BlockRef.number + expiration] |
 | gas |The amount of gas to use for the transaction |- |
 | data |  either the EVM code for account initialization or some input data | - |
 
@@ -46,7 +46,7 @@ Allows a single transaction to carry out multiple tasks.Since the tasks are cont
 | parameter | description | remark |
 | --- | --- | --- |
 | From | transaction sender | - |
-| expiration |the transaction expires | Unit:Number of blocks<br>Suggestion : 720 <br>Block Number ∈[blockRef.number , BlockRef.number + expiration] |
+| expiration |the transaction expires | Unit:Number of blocks<br> `720` as default value <br>Block Number ∈[blockRef.number , BlockRef.number + expiration] |
 | gas |The amount of gas to use for the transaction |- |
 | To | recipient’s address | - |
 | value |  amount transferred to the recipient |  Unit : VET |
@@ -62,7 +62,7 @@ Deploy a contract on VeChainThor
 | --- | --- | --- |
 | contract Deployer | transaction sending will be contract owner as default  | select from account list |
 | contract Data | contract data(hex format) | user need to convert the code into hex format |
-| expiration | the transaction expires | Unit:Number of blocks<br>Suggestion : 720 <br>Block Number ∈[blockRef.number , BlockRef.number + expiration] |
+| expiration | the transaction expires | Unit:Number of blocks<br> `720` as default value <br>Block Number ∈[blockRef.number , BlockRef.number + expiration] |
 | Maximum gas | The amount of gas to use for the transaction|-  |
 
 
@@ -70,8 +70,7 @@ Deploy a contract on VeChainThor
 
 | parameter | description | remark |
 | ------- | ------ | ------ |
-| gasPriceCoef | coefficient used to calculate the total gas price |`0` as default value <BR>Range: `0~255` |
-| dependsOn  | ID of the transaction on which the current transaction depends |if dependsOn is NOT `null`,then only the transaction was successfully on chain will be execute |
+| gasPriceCoef | coefficient used to calculate the total gas price |`128` as default value <BR>Range: `0~255` |
 | blockRef | reference to a specific block | `best block number` as default value. |
 
 
@@ -142,7 +141,7 @@ Provides detailed information on VeChainThor
 ### Faucet
 Faucet only available in Testnet, it bring amount of VET & VTHO to developer to explore the VeChainThor.
 
-
-
+### Network
+Allow user to switch between mainnet and testnet 
 
 

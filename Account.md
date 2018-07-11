@@ -1,4 +1,3 @@
-# Account
 When you first launch the Sync, the first step before exploring the [thor](https://github.com/vechain/thor) is create an account. once you open the account modular, it will walk you through creating an account and asking you to write down the mnemonic words. its very import to put your mnemonic words safe, there is no forgot mnemonic words option. once the account has been created, the new account shows up in the wallet section. Clicking on the account will give you more details about the account, such as address VET, and VTHO balance. 
 
 ![Account](./Images/Account.png)
